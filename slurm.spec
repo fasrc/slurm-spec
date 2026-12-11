@@ -765,7 +765,7 @@ fi
 %preun sackd
 %systemd_preun sackd.service
 %postun sackd
-%systemd_postun_with_restart sackd.service
+%systemd_postun sackd.service
 
 %post slurmctld
 %systemd_post slurmctld.service
